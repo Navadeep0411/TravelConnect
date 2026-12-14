@@ -1,0 +1,10 @@
+{
+  "name": "TravelConnect AI",
+  "short_name": "TravelConnect",
+  "description": "Meet like-minded people nearby while you travel.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111827",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

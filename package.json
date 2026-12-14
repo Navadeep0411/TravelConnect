@@ -1,0 +1,20 @@
+{
+  "name": "travelconnect-ai",
+  "version": "1.0.0",
+  "description": "TravelConnect AI - location-based AI networking (hackathon MVP)",
+  "main": "server/src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/src/index.js",
+    "test": "node server/test/smoke.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "express": "^4.22.3",
+    "socket.io": "^4.8.4"
+  }
+}
